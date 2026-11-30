@@ -1,5 +1,11 @@
 # 0.2.0-rc.4 — 2026-11-21
 
+## 0.2.0-rc.4 · 2026-11-30
+
+更新餐盒与冰箱共用的封存锁，适配 Loot Tracker 2.0.1。
+
+Updates the shared lunchbox and fridge seal guard for Loot Tracker 2.0.1.
+
 共享库存锁支持 Loot Tracker 1.8.5 与 1.8.6。版本继续匹配返鲜冰箱的共享锁校验。
 
 The shared inventory lock supports Loot Tracker 1.8.5 and 1.8.6. The version remains compatible with the Freshness Fridge lock check.

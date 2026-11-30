@@ -2,6 +2,10 @@
 
 [简体中文](README.md) · [English](README.en.md)
 
+## 0.2.0-rc.4 · 2026-11-30
+
+Updates the shared lunchbox and fridge seal guard for Loot Tracker 2.0.1. Offline checks cover Build 42.22.2 single-player. The new interactions await in-game confirmation.
+
 **November 15 publication revision**. Updates the sealing and crafting guard when using Backpack EX. Batch rules and models follow 0.2.0-rc.4. Combined offline checks passed. In-game crafting awaits acceptance.
 
 The 0.2.0-rc.4 hotfix supports Container Upgrades 1.1.0-rc.1. That version blocks upgrades and restoration while the lunchbox is attached to the hotbar. The lunchbox still supplies that protection for 1.0.3.
