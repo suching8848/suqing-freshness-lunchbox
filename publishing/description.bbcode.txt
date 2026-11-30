@@ -1,0 +1,45 @@
+[h1]蘇清的返鲜餐盒[/h1]
+好香啊，开饭！把要返鲜的食品直接放进餐盒，右键选择「密封餐盒并开始返鲜」。密封期间无法存取，餐盒仍可整盒搬运。到期统一返鲜并解锁，已到期的批次会在餐盒重新加载时结算。
+
+[h2]制作与设置[/h2]
+[list]
+[*]原生制作菜单有两条路线。使用 1 个原版空餐盒或 2 块小金属板，另备怀表、电子表、经典腕表各 1 件和电线 2 根。螺丝刀保留。
+[*]基础容量 4，可在沙盒设为 1–30。批次默认 12 游戏小时，范围 0.25–24。允许变质食品由独立沙盒开关控制。
+[*]直接放入标准可腐坏食品。烧焦、受污染、受精或不支持的食物须先取出。停用或回退前先完成密封批次。
+[/list]
+
+[h2]背包挂点与可选减重补丁[/h2]
+支持已有普通、大型和 ALICE 背包底部睡袋挂点。普通容器升级 1.0.3 可选，升级和还原前先卸下并清空餐盒。
+同包的「蘇清的返鲜餐盒外挂减重修复」让外挂餐盒的食品按当前容器减重比例计算。使用时另启用 [b]SuQingLunchboxAttachedWeight_4222[/b]，安装并启用 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy 2.3.4[/url]，批准 Java 模组后完整重启。餐盒本体可以单独启用。
+
+[h2]适用范围[/h2]
+本体 0.2.0-rc.4，配套补丁 0.1.0-rc.1。B42.22.2 单人离线验证通过，覆盖密封批次、Loot Tracker 1.8.5 / 1.8.6 / 2.0 / 2.0.1、三种挂点减重与原生角色负重。仍待游戏内验收。手持及地面模型独立衍生自原版餐盒。
+[b]本体 Mod ID[/b] SuQingFreshnessLunchbox
+
+[hr]
+
+[h1]SuQing's Freshness Lunchbox[/h1]
+Smells good. Dig in! Put eligible food directly inside, then choose Seal Lunchbox and Start Restoration from the context menu. You can carry the sealed box while access stays locked. The batch restores the food and unlocks when due. An overdue batch completes when the box is loaded again.
+
+[h2]Crafting and settings[/h2]
+[list]
+[*]The native crafting menu offers two routes. Use an empty vanilla lunchbox or two small metal sheets, plus one pocket watch, one digital watch, one classic wristwatch and two electric wires. You keep the screwdriver.
+[*]Base capacity defaults to 4 and ranges from 1 to 30. A batch defaults to 12 game hours, with a range of 0.25–24. A separate sandbox option controls rotten food.
+[*]Load standard perishable food directly. Remove burnt food, tainted food, fertilized eggs and unsupported items. Finish active batches before disabling the mod or rolling back.
+[/list]
+
+[h2]Backpack attachment and optional weight fix[/h2]
+Uses existing ordinary, large and ALICE backpack-bottom bedroll slots. Ordinary Container Upgrades 1.0.3 is optional. Detach and empty the box before upgrading or restoring it.
+The included Lunchbox Attached Weight Fix applies the current container reduction to food in an attached box. Enable [b]SuQingLunchboxAttachedWeight_4222[/b] alongside the lunchbox and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy 2.3.4[/url], approve the Java mod and restart. The main lunchbox can be enabled on its own.
+
+[h2]Compatibility[/h2]
+Lunchbox 0.2.0-rc.4 and weight fix 0.1.0-rc.1. Offline B42.22.2 single-player checks cover sealed batches, Loot Tracker 1.8.5 / 1.8.6 / 2.0 / 2.0.1 and native carry weight on the three backpack slots. In-game testing is pending. Held and ground models are independently derived from the vanilla lunchbox.
+[b]Main Mod ID[/b] SuQingFreshnessLunchbox
+
+本轮同步背包 EX 组合的密封制作保护逻辑。 / The current revision updates the sealed crafting guard for Backpack EX.
+
+普通容器升级 1.1.0-rc.1 使用原生快捷栏挂点保护，1.0.3 仍由餐盒保护。
+Container Upgrades 1.1.0-rc.1 uses its native hotbar attachment guard, and the lunchbox still guards 1.0.3.
+
+更新餐盒与冰箱共用的封存锁，适配 Loot Tracker 2.0.1。
+Updates the shared lunchbox and fridge seal guard for Loot Tracker 2.0.1.

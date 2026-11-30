@@ -13,12 +13,12 @@
   "upload_acknowledged": true,
   "native_readback_verified": true,
   "gameplay_acceptance_changed": false,
-  "recorded_at_bjt": "2026-11-18T02:59:26.373021+08:00",
+  "recorded_at_bjt": "2026-11-30T11:03:32+08:00",
   "identity_policy": "Reuse this item for later updates; never create another item merely because a new local candidate is prepared.",
   "uploaded": true,
   "uploaded_verified_private": false,
-  "verified_at_bjt": "2026-11-18T02:59:26.373021+08:00",
-  "verification_scope": "Native success plus exact text, metadata tree hash, content-byte total, tags and preview presence; not a remote per-file SHA download.",
+  "verified_at_bjt": "2026-11-30T11:03:32+08:00",
+  "verification_scope": "Uncached SteamUGC readback, public API and SHA-256 for every independently downloaded SteamCMD file.",
   "preparation_record_policy": "Current mutable item identity/status. Historical release snapshots remain unchanged. current_update_uploaded distinguishes the newly prepared update.",
   "previous_verified_upload": {
     "visibility": "private",
@@ -27,12 +27,12 @@
     "recorded_at_bjt": "2026-11-06T22:12:38.901484+08:00",
     "verification_scope": "Native uploaded title, description, metadata, content bytes, tags, preview, dependencies and visibility2 read back. Gameplay acceptance unchanged."
   },
-  "live_visibility_verified_at_bjt": "2026-11-18T02:59:26.373021+08:00",
+  "live_visibility_verified_at_bjt": "2026-11-30T11:03:32+08:00",
   "current_update_version": "0.2.0-rc.4",
   "current_update_uploaded": true,
   "uploaded_verified_public": true,
-  "current_publication": "publishing/publication-20261118.json",
-  "current_content_tree_sha256": "379cce1d8e5d7c7fa9b5827c28a386f77558776ac354c8394d2601db88c54b3c",
+  "current_publication": "publishing/verification-20261130.json",
+  "current_content_tree_sha256": "89c9c717e3f3489e83a92dc03b3270c62ad7a8cee81dc4de16181bb084a59e4a",
   "current_mod_versions": {
     "SuQingFreshnessLunchbox": "0.2.0-rc.4",
     "SuQingLunchboxAttachedWeight_4222": "0.1.0-rc.1"
@@ -43,11 +43,28 @@
     "SuQingFreshnessLunchbox": "0.2.0-rc.4",
     "SuQingLunchboxAttachedWeight_4222": "0.1.0-rc.1"
   },
-  "content_tree_sha256": "379cce1d8e5d7c7fa9b5827c28a386f77558776ac354c8394d2601db88c54b3c",
-  "content_bytes": 3813564,
+  "content_tree_sha256": "89c9c717e3f3489e83a92dc03b3270c62ad7a8cee81dc4de16181bb084a59e4a",
+  "content_bytes": 3814116,
   "content_file_count": 48,
-  "tags": "Build 42,Food,Items,QOL,WIP",
+  "tags": [
+    "Build 42",
+    "Food",
+    "Items",
+    "QOL",
+    "WIP"
+  ],
   "actual_workshop_children": [],
   "actual_preview_bytes": 621554,
-  "previous_publication_summary": "publishing/publication-20261115.json"
+  "previous_publication_summary": {
+    "version": "0.2.0-rc.4",
+    "content_tree_sha256": "04384d2d03d3248eb910ef65436a3c5ad6ecb46d974bc121091f4d5f833bfc4d",
+    "manifest": "4046513870433890461",
+    "record_commit": "2b898003e0c4d5ee619bb2b8107140827b5c2303",
+    "record_file": "publishing/workshop-item.json"
+  },
+  "public_api_readback_verified": true,
+  "workshop_manifest": "8657471501550694603",
+  "source_git_commit": "d5ef321d931642dab07d2ae97622db678055354a",
+  "workshop_updated_at_bjt": "2026-11-30T11:03:20+08:00",
+  "native_verification": "publishing/verification-20261130.json"
 }

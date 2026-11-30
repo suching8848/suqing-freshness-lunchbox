@@ -1,0 +1,6 @@
+0.2.0-rc.4 · 2026-11-30
+更新餐盒与冰箱共用的封存锁，适配 Loot Tracker 2.0.1。
+已完成离线核验，游戏内验收按各功能记录。
+
+Updates the shared lunchbox and fridge seal guard for Loot Tracker 2.0.1.
+Checked offline. See the module guides for gameplay verification.

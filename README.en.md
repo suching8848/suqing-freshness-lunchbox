@@ -4,6 +4,8 @@
 
 ## 0.2.0-rc.4 · 2026-11-30
 
+Public release 0.2.0-rc.4. All 48 downloaded files matched the release package. [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693433) · [Verification](publishing/verification-20261130.json)
+
 Updates the shared lunchbox and fridge seal guard for Loot Tracker 2.0.1. Offline checks cover Build 42.22.2 single-player. The new interactions await in-game confirmation.
 
 **November 15 publication revision**. Updates the sealing and crafting guard when using Backpack EX. Batch rules and models follow 0.2.0-rc.4. Combined offline checks passed. In-game crafting awaits acceptance.
