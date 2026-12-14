@@ -1,0 +1,200 @@
+{
+  "SuQingFreshnessLunchbox": {
+    "folder": "mods/SuQingFreshnessLunchbox/42.23",
+    "files": {
+      "icon.png": {
+        "sha256": "bea52933c046e7e0d9099bd6d7145e8d2273140a639c772baea06c59910d1d00",
+        "bytes": 28191
+      },
+      "mod.info": {
+        "sha256": "677b9154cee43a97b015efe078cb6ce9ec28bb9aaa68890faa10797040b19928",
+        "bytes": 587
+      },
+      "poster.png": {
+        "sha256": "2b5eadda8952ee914e5de108da1cc4a4c5e80ab9f113f9cc8ab776a968d59a6a",
+        "bytes": 3369076
+      },
+      "media/fileGuidTable.xml": {
+        "sha256": "85e6c8dfdf6eac7ac5b8514d6446ef8f59e4937061817b34e6d5dce643f0e72c",
+        "bytes": 415
+      },
+      "media/sandbox-options.txt": {
+        "sha256": "b0d8284d42204d4d19f243edd118b10c847ad420bc2fda4d5d7140face139dae",
+        "bytes": 692
+      },
+      "media/scripts/items_FreshnessLunchbox.txt": {
+        "sha256": "33d699cb21c04da4bfa5954e5fa057c113fcc66c4dd9794f1be5f314535092e8",
+        "bytes": 948
+      },
+      "media/scripts/models_FreshnessLunchbox.txt": {
+        "sha256": "dd2326dd77eb244d5d40eee2f490aeffca32e7be8a076bea82b000e2a68e10a6",
+        "bytes": 236
+      },
+      "media/scripts/models_FreshnessLunchbox_Attached.txt": {
+        "sha256": "9b051d754374aa80fec2a9d5b67f2c35162967300301625d92420707902e3a9c",
+        "bytes": 727
+      },
+      "media/scripts/recipes_FreshnessLunchbox.txt": {
+        "sha256": "6e393b1deda6c8c19cba5df0c18b36b599e55e40b14a127aac40c61392978971",
+        "bytes": 3119
+      },
+      "media/textures/Item_SuQingFreshnessLunchbox.png": {
+        "sha256": "e20b8887a7b7dac431d4836fdf2d6948b8c6e66a4f60feb38da3436636ae673e",
+        "bytes": 2266
+      },
+      "media/textures/Clothes/Bag/SuQingFreshnessLunchbox.png": {
+        "sha256": "0060a604a6ec16dc8e151ec2057182195b876b6ab88d8d9d7a9e3ce1d143ebff",
+        "bytes": 59463
+      },
+      "media/models_X/WorldItems/SuQingFreshnessLunchbox/SuQingFreshnessLunchbox_Ground.fbx": {
+        "sha256": "dc747871cbec8ac1f53bbbdaf63f7c5be1c4905d441602fa1ec14fd78fbc3e29",
+        "bytes": 38640
+      },
+      "media/models_X/Skinned/BackPacks/SuQingFreshnessLunchbox_LHand.x": {
+        "sha256": "55f10e31f7ec674919896235b1897b96d582c5177060a56e08c0285d1b825da3",
+        "bytes": 96289
+      },
+      "media/models_X/Skinned/BackPacks/SuQingFreshnessLunchbox_RHand.x": {
+        "sha256": "fc5f195e211159ec4bd5e4aace97173f82dbdcc0a67f0ae3bf6ab005fa1e67dc",
+        "bytes": 96761
+      },
+      "media/lua/client/SuQingFreshnessLunchbox_AttachedContainers.lua": {
+        "sha256": "da994c961585f27fb283f09422b0de0de828ca5cb78739843b391a0399b85663",
+        "bytes": 4421
+      },
+      "media/lua/client/SuQingFreshnessLunchbox_Attachments.lua": {
+        "sha256": "8ebfecb95bdf77cb44853be5f83a2aed632c280b85707b69e7ec629f75893ce5",
+        "bytes": 5049
+      },
+      "media/lua/client/SuQingFreshnessLunchbox_Crafting.lua": {
+        "sha256": "d5587968b3738ccac1042788f7f8eafdaa034af42ef9d224e26817f915195133",
+        "bytes": 1263
+      },
+      "media/lua/client/SuQingFreshnessLunchbox_Lock.lua": {
+        "sha256": "3859fb740319fa52bcaa4605bb9357890354eabbf7ca29de252ab80cc9fff1c6",
+        "bytes": 14099
+      },
+      "media/lua/client/SuQingFreshnessLunchbox_Runtime.lua": {
+        "sha256": "2425268db2fa0738706426768b097fbb436ab45269c9f0d3990f932995c84560",
+        "bytes": 17246
+      },
+      "media/lua/client/SuQingFreshnessLunchbox_UI.lua": {
+        "sha256": "6dbfba75f0caa488935e76f279a3da27188f368558db5d918320e3903e0eea1c",
+        "bytes": 3123
+      },
+      "media/lua/shared/SuQingFreshnessLunchbox/Batch.lua": {
+        "sha256": "d9bd78dafe4f846356664a7ce97ad58db8e8725aab79225e8508edf2f57a3a41",
+        "bytes": 13190
+      },
+      "media/lua/shared/SuQingFreshnessLunchbox/Core.lua": {
+        "sha256": "9c1d98e1f01acc8ad368e3e295a0ae13edac1fa78871608162982b27941cbcfd",
+        "bytes": 24698
+      },
+      "media/lua/shared/SuQingFreshnessLunchbox/Crafting.lua": {
+        "sha256": "37731dabd4153cb75cfd9abb7e145bec217e3373d4bcda060b35b1091db1273e",
+        "bytes": 5665
+      },
+      "media/lua/shared/Translate/CH/IG_UI.json": {
+        "sha256": "48969f2e98c74bbc34a02365924c5f53d4c1342b0bb9d2b7eee769c3ec4eaeae",
+        "bytes": 3364
+      },
+      "media/lua/shared/Translate/CH/ItemName.json": {
+        "sha256": "d04da6a65c8dbde87185256f1cd141d4b424e74425f4ac8f1b4e3ace1deefe46",
+        "bytes": 78
+      },
+      "media/lua/shared/Translate/CH/Mod.json": {
+        "sha256": "6df070a9df758fa52f26a2f10af2794dbc6e458d51a73dfaa175c269f81b4f84",
+        "bytes": 233
+      },
+      "media/lua/shared/Translate/CH/Recipes.json": {
+        "sha256": "046b17a5a7ce0fa51a6f9ac964ecd4b4d518e6ec5c1ce9f62831f4d76c918ee7",
+        "bytes": 168
+      },
+      "media/lua/shared/Translate/CH/Sandbox.json": {
+        "sha256": "4b2e65543155e81db9c98369b9750474121f66d393814263c7085d9de5a87339",
+        "bytes": 773
+      },
+      "media/lua/shared/Translate/CH/Tooltip.json": {
+        "sha256": "24e6a5910771c59a87ab215537fe4cf79793d4c3882ee68a397d1a7a696317fb",
+        "bytes": 555
+      },
+      "media/lua/shared/Translate/CN/IG_UI.json": {
+        "sha256": "ae14a197413980a44a5894426d012ed0f8646b3329b84f78e6c70aafc48688b2",
+        "bytes": 3364
+      },
+      "media/lua/shared/Translate/CN/ItemName.json": {
+        "sha256": "d04da6a65c8dbde87185256f1cd141d4b424e74425f4ac8f1b4e3ace1deefe46",
+        "bytes": 78
+      },
+      "media/lua/shared/Translate/CN/Mod.json": {
+        "sha256": "23330e4b1239fbdf9ffa6352b4fcc4703ef8155064af1f04b758d711b30c85b5",
+        "bytes": 231
+      },
+      "media/lua/shared/Translate/CN/Recipes.json": {
+        "sha256": "046b17a5a7ce0fa51a6f9ac964ecd4b4d518e6ec5c1ce9f62831f4d76c918ee7",
+        "bytes": 168
+      },
+      "media/lua/shared/Translate/CN/Sandbox.json": {
+        "sha256": "35d0dbbda72f247c7d894a8624972c4b944fe8ababadb3063a7fe0814ea35861",
+        "bytes": 773
+      },
+      "media/lua/shared/Translate/CN/Tooltip.json": {
+        "sha256": "983866f4dd272d1f31bce16c8588abf4448826122af69cfdf73d5517143414b2",
+        "bytes": 555
+      },
+      "media/lua/shared/Translate/EN/IG_UI.json": {
+        "sha256": "debe6a29178ebaaf2ba0a26ebe9ebd7e07dc29c060d872a297aa25ffbd38f3c6",
+        "bytes": 3682
+      },
+      "media/lua/shared/Translate/EN/ItemName.json": {
+        "sha256": "b377a8f70b212ca7e09e8e1c702d5e8ec13a2a107f945f3bfc52dcf66f5e64c4",
+        "bytes": 84
+      },
+      "media/lua/shared/Translate/EN/Mod.json": {
+        "sha256": "198655541dafe835c6374d9cf7f1581cae6ccb2c59595b385bbf9656f4dbe8d8",
+        "bytes": 258
+      },
+      "media/lua/shared/Translate/EN/Recipes.json": {
+        "sha256": "772de3dd90fe27248ab949e74af9efee4e3cd1050b4a37a936e99a761c1e0a27",
+        "bytes": 192
+      },
+      "media/lua/shared/Translate/EN/Sandbox.json": {
+        "sha256": "788c5e0e362fa8906f99b5fff279e0c5367f553a89474c07ec85d8ba0024fde4",
+        "bytes": 872
+      },
+      "media/lua/shared/Translate/EN/Tooltip.json": {
+        "sha256": "9639085bf00e3a1cfbd7bcda9426fe9b4a2a13ab991c51998a60bbc85007915c",
+        "bytes": 687
+      },
+      "media/inventory/world/WItem_SuQingFreshnessLunchbox.png": {
+        "sha256": "53dbfbca857273622c96db02956831a0e02a3ea6b84fd052e3d1876d291253e0",
+        "bytes": 1459
+      },
+      "media/clothing/clothingItems/SuQingFreshnessLunchbox_LHand.xml": {
+        "sha256": "6a1b26e4dae58b9d84c5862fdce299d85bb03abc38e604b148ca5b232274d0e9",
+        "bytes": 530
+      },
+      "media/clothing/clothingItems/SuQingFreshnessLunchbox_RHand.xml": {
+        "sha256": "8b93e70e0d1db92b64ead0d530f34b5029ce14e6087f15e053c209c2ec9f60d4",
+        "bytes": 530
+      }
+    }
+  },
+  "SuQingLunchboxAttachedWeight_4222": {
+    "folder": "mods/SuQingLunchboxAttachedWeight_4222/42.23",
+    "files": {
+      "mod.info": {
+        "sha256": "367a2016aafc5dcc99a1bc9603b9b6e0739e31d5374e2a2f273e7fcdb142cd51",
+        "bytes": 823
+      },
+      "README.txt": {
+        "sha256": "ad8c762a7c9e8f9ebe11fa962958ddf01f199c2af9bb865dc08f386766051870",
+        "bytes": 1648
+      },
+      "media/java/client/SuQingLunchboxAttachedWeight.jar": {
+        "sha256": "35d8a6b36d1debbd6b480a126e2fd765166cd0ee3cff2a66673c7269165d14d2",
+        "bytes": 5667
+      }
+    }
+  }
+}

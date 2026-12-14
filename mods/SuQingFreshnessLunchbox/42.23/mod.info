@@ -1,0 +1,10 @@
+name=SuQing's Freshness Lunchbox
+id=SuQingFreshnessLunchbox
+author=SuQing
+modversion=0.2.0-rc.4
+icon=icon.png
+poster=poster.png
+loadModAfter=SuQingFreshnessFridge,SuQingRefrigerationUpgrade_4221,SuQingContainerUpgrade_4221,CleanUI,Neat_Crafting
+description=Load perishable food and start a batch from the lunchbox context menu. It stays sealed until the food is fresh. B42.23.0 single-player test build. / 把可腐坏食品放入后，右键开启返鲜。处理中锁住取放，到期恢复新鲜并解锁。B42.23.0 单人测试版。
+versionMin=42.23.0
+versionMax=42.23.0

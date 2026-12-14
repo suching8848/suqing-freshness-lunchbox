@@ -2,6 +2,16 @@
 
 [简体中文](README.md) · [English](README.en.md)
 
+## B42.23.0 · 2026-12-15
+
+[3834693433 · 0.2.0-rc.4+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693433) · [SHA-256](publishing/42.23.0-3834693433.json)
+
+新增 42.23.0 分支，保留旧版分支与 Mod ID。同步容器升级兼容和发现逻辑。可选原生减重组件匹配 42.23.0 与 ZombieBuddy 2.3.4，更新后需要重新批准。已离线检查版本选择、Lua 编译和配置，实机待验收。
+
+[分支文件清单](publishing/branches-42.23.0.json)列出工坊文件及校验值。完整安装包请使用上面的原工坊条目。部分资源和编译产物仅随工坊包分发。
+
+---
+
 ## 0.2.0-rc.4 · 2026-11-30
 
 已发布 0.2.0-rc.4。从 Steam 下载的 48 个文件均与发布包一致。[创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693433) · [核验记录](publishing/verification-20261130.json)

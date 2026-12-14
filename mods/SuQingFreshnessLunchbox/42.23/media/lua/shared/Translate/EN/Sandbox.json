@@ -1,0 +1,11 @@
+{
+  "Sandbox_SuQingFreshnessLunchbox": "SuQing's Freshness Lunchbox",
+  "Sandbox_SFL_Enabled": "Enable freshness restoration",
+  "Sandbox_SFL_Enabled_tooltip": "Disabling this prevents new batches. Sealed batches continue.",
+  "Sandbox_SFL_BaseCapacity": "Starting capacity of newly initialized lunchboxes",
+  "Sandbox_SFL_BaseCapacity_tooltip": "Default 4, range 1–30. Applied only once to each new lunchbox. Existing boxes, upgrades and original-stat restoration are never overwritten by later sandbox changes.",
+  "Sandbox_SFL_AllowRotten": "Allow restoration of rotten food",
+  "Sandbox_SFL_AllowRotten_tooltip": "Allows batches containing rotten food that still exists.",
+  "Sandbox_SFL_BatchHours": "Batch restoration duration (game hours)",
+  "Sandbox_SFL_BatchHours_tooltip": "Default 12, range 0.25–24. Each batch keeps the duration selected at the start."
+}
