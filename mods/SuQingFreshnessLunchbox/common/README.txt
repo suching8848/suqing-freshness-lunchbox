@@ -1,3 +1,9 @@
+0.2.0-rc.6 · B42.23.0
+沙盒新增「制作配方」。默认配方保留怀表，简易配方只免去怀表。两种路线都可用，切换后重新进入存档。兼容容器升级 1.1.0-rc.2 的挂点保护。
+In Sandbox, choose Default or Simple under Crafting recipe. Simple skips only the pocket watch for both routes. Reload your save after switching. Supports the attachment guard in Container Upgrades 1.1.0-rc.2.
+离线检查通过，实机待验。 / Offline checks passed. In-game testing pending.
+
+B42.22.2 · 旧版记录 / Previous release
 蘇清的返鲜餐盒 / SuQing's Freshness Lunchbox 0.2.0-rc.4
 B42.22.2 单人批次候选。放入食品后右键开启返鲜，封盒期间锁住取放。到期统一恢复新鲜。餐盒独立沙盒默认12游戏小时，范围0.25–24。
 背包底部挂点仍可搬运餐盒。批次结束后再清空升级、停用或回退。

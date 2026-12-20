@@ -26,6 +26,88 @@ function F.RecipeMode(recipe)
     return F.recipeModes[name]
 end
 
+-- Keep both native recipe IDs. The same InputScript appears in the ingredient
+-- list and the ordered I/O list. Preserve object identity when restoring it.
+local function snapshot(list)
+    local result={}
+    for i=0,list:size()-1 do result[i+1]=list:get(i) end
+    return result
+end
+local function identical(list,rows)
+    if list:size()~=#rows then return false end
+    for i=1,#rows do if list:get(i-1)~=rows[i] then return false end end
+    return true
+end
+local function replace(list,rows)
+    list:clear()
+    for i=1,#rows do list:add(rows[i]) end
+    assert(identical(list,rows))
+end
+local function without(rows,watch)
+    local result={}
+    for i=1,#rows do
+        if rows[i]~=watch then result[#result+1]=rows[i] end
+    end
+    assert(#result==#rows-1)
+    return result
+end
+local function inspect(recipe,old)
+    local inputs,lines=recipe:getInputs(),recipe:getIoLines()
+    if old and old.recipe==recipe then
+        assert(identical(inputs,old.currentInputs) and identical(lines,old.currentLines))
+        return old
+    end
+    assert(inputs:size()==6)
+    local pocket=inputs:get(2)
+    local ids=pocket:getItems()
+    assert(ids:size()==1 and ids:get(0)=="Base.Pocketwatch" and pocket:getAmount()==1 and pocket:isDestroy())
+    local full,all=snapshot(inputs),snapshot(lines)
+    return {recipe=recipe,full=full,all=all,short=without(full,pocket),simple=without(all,pocket),
+        currentInputs=full,currentLines=all}
+end
+function F.ApplyRecipeMode()
+    if not C.SP() then return false end
+    local opts=SandboxVars and SandboxVars.SuQingFreshnessLunchbox
+    local easy=opts and tonumber(opts.RecipeMode)==2 or false
+    if not easy and not F.recipeState then return true end
+    local plan={}
+    local ok,err=pcall(function()
+        local manager=getScriptManager()
+        for id in pairs(F.recipeModes) do
+            local recipe=manager:getCraftRecipe(id)
+            assert(recipe and F.RecipeMode(recipe))
+            plan[id]=inspect(recipe,F.recipeState and F.recipeState[id])
+        end
+        for _,s in pairs(plan) do
+            local want=easy and s.short or s.full
+            if want~=s.currentInputs then
+                s.changing=true
+                replace(s.recipe:getInputs(),want)
+                replace(s.recipe:getIoLines(),easy and s.simple or s.all)
+            end
+        end
+    end)
+    if not ok then
+        for _,s in pairs(plan) do
+            if s.changing then
+                replace(s.recipe:getInputs(),s.currentInputs)
+                replace(s.recipe:getIoLines(),s.currentLines)
+                s.changing=nil
+            end
+        end
+        print("[SuQingFreshnessLunchbox] Recipe switch cancelled: "..tostring(err))
+        return false
+    end
+    for _,s in pairs(plan) do
+        s.changing=nil
+        s.currentInputs=easy and s.short or s.full
+        s.currentLines=easy and s.simple or s.all
+    end
+    F.recipeState=plan
+    F.simpleRecipe=easy
+    return true
+end
+
 -- Called by native inventory acceptance. The category shown in the UI is not
 -- used, so food from other mods may retain their own display categorization.
 function C.AcceptFood(container,item)
@@ -97,7 +179,7 @@ function F.Preflight(data,character,mode)
         end
     end
     if counts.source~=(mode=='lunchbox' and 1 or 0) or counts.metal~=(mode=='metal' and 2 or 0)
-       or counts.digital~=1 or counts.classic~=1 or counts.pocket~=1 or counts.wire~=2
+       or counts.digital~=1 or counts.classic~=1 or counts.pocket~=(F.simpleRecipe and 0 or 1) or counts.wire~=2
        or counts.tool~=1 then return false,"input_count" end
     return true
 end

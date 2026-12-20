@@ -31,3 +31,11 @@ option SuQingFreshnessLunchbox.AllowRotten
     page = SuQingFreshnessLunchbox,
     translation = SFL_AllowRotten,
 }
+option SuQingFreshnessLunchbox.RecipeMode
+{
+    type = enum,
+    numValues = 2,
+    default = 1,
+    page = SuQingFreshnessLunchbox,
+    translation = SFL_RecipeMode,
+}

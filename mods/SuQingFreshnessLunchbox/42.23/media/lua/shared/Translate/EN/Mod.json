@@ -1,4 +1,4 @@
 {
   "name": "SuQing's Freshness Lunchbox",
-  "description": "42.23.0 candidate. Previous version notes: Load perishable food and start a batch from the lunchbox context menu. It stays sealed until the food is fresh. B42.23.0 single-player test build."
+  "description": "Seal perishable food from the context menu. The box unlocks when the food is fresh. Choose the default recipe or skip the pocket watch with the simple recipe. B42.23.0 single-player."
 }

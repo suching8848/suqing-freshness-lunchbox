@@ -2,6 +2,28 @@
 
 [简体中文](README.md) · [English](README.en.md)
 
+## B42.23.0 · 2026-12-20
+
+[0.2.0-rc.6](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693433) · [Release verification](publishing/42.23.0-3834693433.json)
+
+In Sandbox, choose Default or Simple under Crafting recipe. Simple skips only the pocket watch for both routes. Reload your save after switching. Supports the attachment guard in Container Upgrades 1.1.0-rc.2.
+
+Open **Sandbox → SuQing’s Freshness Lunchbox → Crafting recipe**. `SuQingFreshnessLunchbox.RecipeMode` uses 1 for Default and 2 for Simple. Existing saves without this option use Default.
+
+| Ingredient | Default | Simple |
+| --- | --- | --- |
+| Empty vanilla lunchbox or small metal sheets | 1 box or 2 sheets | 1 box or 2 sheets |
+| Digital watch and classic wristwatch | 1 each | 1 each |
+| Electric wires | 2 | 2 |
+| Pocket watch | 1 | None |
+| Screwdriver | Kept | Kept |
+
+Existing lunchboxes, sealed batches, duration and capacity are unchanged. Unfavorite and unequip materials, and use an unmodified empty box. [Recipe tests](tests/RecipeBridge.java) exercise native script objects and Lua switching.
+
+Verified the anonymous Steam download file by file. Offline checks passed. In-game testing is pending. Get the complete runtime from the Workshop. [Branch manifest](publishing/branches-42.23.0.json)
+
+## Earlier releases and usage notes
+
 ## B42.23.0 · 2026-12-15
 
 [3834693433 · 0.2.0-rc.4+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693433) · [SHA-256](publishing/42.23.0-3834693433.json)
@@ -24,7 +46,7 @@ The 0.2.0-rc.4 hotfix supports Container Upgrades 1.1.0-rc.1. That version block
 
 Current item identity, visibility and upload status: [workshop-item.json](publishing/workshop-item.json). Frozen manifests under release/ retain their preparation-time state; an old uploaded=false value there does not describe the current Steam item.
 
-Public Workshop release **0.2.0-rc.4** includes optional attached weight fix **0.1.0-rc.1**. [Workshop item](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693433) · [Publication record](publishing/publication-20261115.json)
+Earlier Workshop release **0.2.0-rc.4** includes optional attached weight fix **0.1.0-rc.1**. [Workshop item](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693433) · [Publication record](publishing/publication-20261115.json)
 
 **0.2.0-rc.4** is a Project Zomboid B42.22.2 single-player batch restoration candidate. The mod ID is `SuQingFreshnessLunchbox` and the item ID is `SuQingFreshnessLunchbox.FreshnessLunchbox`.
 
@@ -107,7 +129,7 @@ See `docs/attachment-candidate-20261107.txt` for the handoff. Historical frozen 
 ## Defaults and settings
 
 - Capacity **4**, weight **1.0**, weight reduction **50%**, based on the installed vanilla `Base.Lunchbox`.
-- Lunchbox sandbox settings cover the master switch, initial capacity, batch duration and rotten-food permission. The fridge uses its own settings.
+- Lunchbox sandbox settings cover the master switch, initial capacity, batch duration, rotten-food permission and recipe mode. The fridge uses its own settings.
 - Base capacity defaults to 4, range 1–30, and applies once to new lunchboxes. Existing boxes and upgrades retain their capacity.
 - `SuQingFreshnessLunchbox.BatchHours` defaults to **12 game hours**, range **0.25–24**. Each batch keeps the deadline set when it starts. The master switch controls new batches.
 - Each batch accepts directly stored food with supported perishable lifetimes. Remove burnt food, fertilized eggs, tainted food and unsupported items before starting. Rotten-food eligibility follows the sandbox setting.
@@ -119,10 +141,12 @@ The vanilla `MaxItemSize=1` is preserved and the container accepts standard Food
 
 Native crafting offers two recipes with the same output. A screwdriver is retained in both:
 
+These are the default recipes. Simple mode on 42.23 omits only the pocket watch.
+
 1. One empty vanilla lunchbox, one pocket watch, one digital watch, one classic analog wristwatch and two electric wires.
 2. Two small metal sheets, one pocket watch, one digital watch, one classic analog wristwatch and two electric wires.
 
-Common vanilla digital/classic left/right and color variants are accepted as separate families; three distinct physical timepieces are required. Native crafting owns payment and cancellation, with no separate refund loop. The lunchbox conversion input must be empty, out of both hands and free of container-upgrade records. The metal-sheet route does not require an existing lunchbox.
+Common vanilla digital/classic left/right and color variants are accepted as separate families; Default requires three separate watches and Simple requires only the two wristwatches. Native crafting owns payment and cancellation, with no separate refund loop. The lunchbox conversion input must be empty, out of both hands and free of container-upgrade records. The metal-sheet route does not require an existing lunchbox.
 
 Ordinary `SuQingContainerUpgrade_4221` main mod **1.0.3** includes support for this lunchbox. No separate lunchbox compatibility submod is required. The lunchbox has no dependency on ordinary Container Upgrades: crafting, food storage and freshness restoration work independently when that mod is absent or disabled.
 

@@ -1,4 +1,8 @@
 # SuQing's Freshness Lunchbox
+
+In Sandbox, choose Default or Simple under Crafting recipe. Simple skips only the pocket watch for both routes. Reload your save after switching. Supports the attachment guard in Container Upgrades 1.1.0-rc.2. `SuQingFreshnessLunchbox.RecipeMode`
+
+### Default recipe
 Smells good—dig in! A portable food container that gradually restores freshness. Carry it in either hand or keep it in a bag, furniture, vehicle or loaded ground storage. No batteries or power are needed. Eligible food restores together.
 
 ## Craft and use

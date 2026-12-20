@@ -3,7 +3,7 @@ SuQingFreshnessLunchbox=SuQingFreshnessLunchbox or {}
 local C=SuQingFreshnessLunchbox
 if C.coreLoaded then return C end
 C.coreLoaded=true
-C.version="0.2.0-rc.4"
+C.version="0.2.0-rc.6"
 C.FullType="SuQingFreshnessLunchbox.FreshnessLunchbox"
 C.boxKey="SuQingFreshnessLunchbox"
 C.foodKey="SuQingFreshnessLunchboxFood"

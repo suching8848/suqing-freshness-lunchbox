@@ -27,4 +27,5 @@ function F.Install()
 end
 F.Install()
 Events.OnGameStart.Add(F.Install)
+Events.OnGameStart.Add(F.ApplyRecipeMode)
 return F

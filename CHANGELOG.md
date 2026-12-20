@@ -1,5 +1,12 @@
 # 0.2.0-rc.4 — 2026-11-21
 
+## 0.2.0-rc.6 · 2026-12-20
+
+沙盒新增「制作配方」。默认配方保留怀表，简易配方只免去怀表。两种路线都可用，切换后重新进入存档。兼容容器升级 1.1.0-rc.2 的挂点保护。
+
+In Sandbox, choose Default or Simple under Crafting recipe. Simple skips only the pocket watch for both routes. Reload your save after switching. Supports the attachment guard in Container Upgrades 1.1.0-rc.2.
+
+
 ## 0.2.0-rc.4 · 2026-11-30
 
 更新餐盒与冰箱共用的封存锁，适配 Loot Tracker 2.0.1。

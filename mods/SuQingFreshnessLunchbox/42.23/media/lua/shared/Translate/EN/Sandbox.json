@@ -7,5 +7,9 @@
   "Sandbox_SFL_AllowRotten": "Allow restoration of rotten food",
   "Sandbox_SFL_AllowRotten_tooltip": "Allows batches containing rotten food that still exists.",
   "Sandbox_SFL_BatchHours": "Batch restoration duration (game hours)",
-  "Sandbox_SFL_BatchHours_tooltip": "Default 12, range 0.25–24. Each batch keeps the duration selected at the start."
+  "Sandbox_SFL_BatchHours_tooltip": "Default 12, range 0.25–24. Each batch keeps the duration selected at the start.",
+  "Sandbox_SFL_RecipeMode": "Crafting recipe",
+  "Sandbox_SFL_RecipeMode_option1": "Default recipe",
+  "Sandbox_SFL_RecipeMode_option2": "Simple recipe",
+  "Sandbox_SFL_RecipeMode_tooltip": "The default recipe needs one pocket watch. The simple recipe skips only the pocket watch. Reload the save after changing this setting."
 }

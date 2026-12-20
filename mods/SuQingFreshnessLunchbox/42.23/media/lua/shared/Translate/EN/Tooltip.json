@@ -1,5 +1,5 @@
 {
   "Tooltip_SFL_Item": "Food only. Right-click to seal and restore freshness. Contents unlock when finished.",
-  "Tooltip_SFL_CraftLunchbox": "Requires one empty, unmodified vanilla lunchbox, one pocket watch, one digital watch, one classic analog wristwatch and two electric wires. Screwdriver retained. Unfavorite materials and remove the source lunchbox and watches from equipped slots. No batteries or electronic scrap.",
-  "Tooltip_SFL_CraftMetal": "Requires two small metal sheets, one pocket watch, one digital watch, one classic analog wristwatch and two electric wires. Screwdriver retained. Three separate watch objects are consumed. No batteries or electronic scrap."
+  "Tooltip_SFL_CraftLunchbox": "One empty, unmodified vanilla lunchbox. One digital watch, one classic watch and two wires. Only the default recipe needs a pocket watch. The screwdriver is kept.",
+  "Tooltip_SFL_CraftMetal": "Two small metal sheets. One digital watch, one classic watch and two wires. Only the default recipe needs a pocket watch. The screwdriver is kept."
 }

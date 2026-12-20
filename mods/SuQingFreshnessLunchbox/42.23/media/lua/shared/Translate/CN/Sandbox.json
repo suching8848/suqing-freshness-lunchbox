@@ -7,5 +7,9 @@
   "Sandbox_SFL_AllowRotten": "允许变质食品返鲜",
   "Sandbox_SFL_AllowRotten_tooltip": "允许对已变质但仍存在的食物开启返鲜。",
   "Sandbox_SFL_BatchHours": "批次返鲜时长（游戏小时）",
-  "Sandbox_SFL_BatchHours_tooltip": "默认12，范围0.25–24。启动时固定本批次时长。"
+  "Sandbox_SFL_BatchHours_tooltip": "默认12，范围0.25–24。启动时固定本批次时长。",
+  "Sandbox_SFL_RecipeMode": "制作配方",
+  "Sandbox_SFL_RecipeMode_option1": "默认配方",
+  "Sandbox_SFL_RecipeMode_option2": "简易配方",
+  "Sandbox_SFL_RecipeMode_tooltip": "默认配方需要 1 只怀表。简易配方免怀表，其余材料不变。更改后重新进入存档生效。"
 }

@@ -49,13 +49,14 @@ function A.OnContainers(page,phase)
 end
 
 -- Ordinary 1.0.3 needs the lunchbox guard because isEquipped() excludes
--- hotbar attachments. Ordinary 1.1.0-rc.1 checks isAttachedItem itself.
+-- hotbar attachments. Ordinary 1.1.0-rc.1 and rc.2 check isAttachedItem itself.
 function A.InstallUpgradeGuard()
     if not C.SP() then return false,'multiplayer' end
     local ordinary=SuQingContainerUpgrade
     if type(ordinary)~='table' then A.upgradeStatus='absent';return false,'absent' end
     local version=ordinary.version
-    if version~='1.0.3' and version~='1.1.0-rc.1' then
+    local native = version=='1.1.0-rc.1' or version=='1.1.0-rc.2'
+    if version~='1.0.3' and not native then
         A.upgradeStatus='unsupported_version'
         warnOnce('unsupported_version',ordinary.version)
         return false,'unsupported_version'
@@ -72,7 +73,7 @@ function A.InstallUpgradeGuard()
         warnOnce('missing_api')
         return false,'missing_api'
     end
-    if version=='1.1.0-rc.1' then
+    if native then
         A.upgradeStatus='native'
         return true
     end
