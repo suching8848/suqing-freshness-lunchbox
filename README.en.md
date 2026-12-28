@@ -2,9 +2,19 @@
 
 [简体中文](README.md) · [English](README.en.md)
 
-## B42.23.0 · 2026-12-20
+## B42.23.0 · 2026-12-29
 
-[0.2.0-rc.6](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693433) · [Release verification](publishing/42.23.0-3834693433.json)
+[0.2.0-rc.7](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693433) · [Release verification](publishing/42.23.0-3834693433.json)
+
+Open **Sandbox → SuQing’s Freshness Lunchbox → Maximum weight per item** to set the limit for one food item. `SuQingFreshnessLunchbox.MaxItemWeight` accepts **0.1–30**. New saves and older saves without the setting use **1.0**.
+
+- Whole ham displays as 1.0 but can weigh 1.000000119 internally. The check allows one step of single-precision rounding at the boundary, so ham fits at the default setting.
+- Try **3.0** for a vanilla pot of stew. There must still be enough space in the box. The context menu tooltip shows the current limit.
+- Reload the save after changing the setting. It applies to new and existing boxes. Lowering the limit leaves contents, sealed batches and capacity upgrades intact.
+
+[Weight limit tests](tests/weight_limit_cases.lua) cover defaults, decimals, invalid values and reloading. The optional attached weight fix stays at 0.1.0-rc.1 with the same JAR.
+
+### Crafting recipe
 
 In Sandbox, choose Default or Simple under Crafting recipe. Simple skips only the pocket watch for both routes. Reload your save after switching. Supports the attachment guard in Container Upgrades 1.1.0-rc.2.
 

@@ -43,8 +43,8 @@
         "bytes": 17246
       },
       "media/lua/client/SuQingFreshnessLunchbox_UI.lua": {
-        "sha256": "6dbfba75f0caa488935e76f279a3da27188f368558db5d918320e3903e0eea1c",
-        "bytes": 3123
+        "sha256": "cace3f1861efb0adbf08f588c3f87c99f686308ddd987169486363bfb79480ef",
+        "bytes": 3375
       },
       "media/lua/shared/SuQingFreshnessLunchbox/Batch.lua": {
         "sha256": "d9bd78dafe4f846356664a7ce97ad58db8e8725aab79225e8508edf2f57a3a41",
@@ -55,12 +55,16 @@
         "bytes": 24698
       },
       "media/lua/shared/SuQingFreshnessLunchbox/Crafting.lua": {
-        "sha256": "c688292d075b75cd83d9b542f4c08bc960efcc5964a2263b16a76a339c9e7212",
-        "bytes": 8647
+        "sha256": "4c37477df181c44aeafeca8eeadc96f584b5094016a9e3956b51693a0916cf1a",
+        "bytes": 8893
+      },
+      "media/lua/shared/SuQingFreshnessLunchbox/WeightLimit.lua": {
+        "sha256": "ed6f26554f38ac601722a43cc6d2215304de4c8fac8651288ddc1551b4a48ecb",
+        "bytes": 4334
       },
       "media/lua/shared/Translate/CH/IG_UI.json": {
-        "sha256": "48969f2e98c74bbc34a02365924c5f53d4c1342b0bb9d2b7eee769c3ec4eaeae",
-        "bytes": 3364
+        "sha256": "8fcdc31cc4d72837a627048df59f7c6cf9d301a0c9a497ecd48730be000657ac",
+        "bytes": 3421
       },
       "media/lua/shared/Translate/CH/ItemName.json": {
         "sha256": "d04da6a65c8dbde87185256f1cd141d4b424e74425f4ac8f1b4e3ace1deefe46",
@@ -75,16 +79,16 @@
         "bytes": 168
       },
       "media/lua/shared/Translate/CH/Sandbox.json": {
-        "sha256": "b830d7054a4169d03799d1177127e28ab4937e38b472c5b111193c4d5c326809",
-        "bytes": 1075
+        "sha256": "a06675f1fa5788440c4b8c1c6d4c94c4c55e4629f190ad5a45272fd2bc0f2542",
+        "bytes": 1391
       },
       "media/lua/shared/Translate/CH/Tooltip.json": {
         "sha256": "1c24c485851f5c511ce56059985add1986b44cd6357969efd061b6f17fcec708",
         "bytes": 467
       },
       "media/lua/shared/Translate/CN/IG_UI.json": {
-        "sha256": "ae14a197413980a44a5894426d012ed0f8646b3329b84f78e6c70aafc48688b2",
-        "bytes": 3364
+        "sha256": "9b091aac9429475fb7046e54b63b4ccaf1c7f293741a48e0f5278ae670160170",
+        "bytes": 3421
       },
       "media/lua/shared/Translate/CN/ItemName.json": {
         "sha256": "d04da6a65c8dbde87185256f1cd141d4b424e74425f4ac8f1b4e3ace1deefe46",
@@ -99,16 +103,16 @@
         "bytes": 168
       },
       "media/lua/shared/Translate/CN/Sandbox.json": {
-        "sha256": "594bb68cd3fdb85653baa25f3f7c3450c829a0ed0194ee5090ca467857bf4b26",
-        "bytes": 1075
+        "sha256": "90cc4307e81dc304672a4cee3c877a79312342980c90ce3a9f4910f5c8537bea",
+        "bytes": 1391
       },
       "media/lua/shared/Translate/CN/Tooltip.json": {
         "sha256": "bc7247a4ed4231b84a5e427c006971ef87d7d8bedca84182f78d49abea36337a",
         "bytes": 467
       },
       "media/lua/shared/Translate/EN/IG_UI.json": {
-        "sha256": "debe6a29178ebaaf2ba0a26ebe9ebd7e07dc29c060d872a297aa25ffbd38f3c6",
-        "bytes": 3682
+        "sha256": "0b8e727523e731267dc3ec3bf953a87df84c837087bf0c907821532948b1551a",
+        "bytes": 3740
       },
       "media/lua/shared/Translate/EN/ItemName.json": {
         "sha256": "b377a8f70b212ca7e09e8e1c702d5e8ec13a2a107f945f3bfc52dcf66f5e64c4",
@@ -123,8 +127,8 @@
         "bytes": 192
       },
       "media/lua/shared/Translate/EN/Sandbox.json": {
-        "sha256": "d517b9563ed0e9e44ed97fbee1ba7c39f61fd2a1a1668daad399bfbe6492f2b7",
-        "bytes": 1200
+        "sha256": "cfbc0000f8aee096c2807a3e4f0539f36cab00c69b451bde0c01265039ded1e9",
+        "bytes": 1542
       },
       "media/lua/shared/Translate/EN/Tooltip.json": {
         "sha256": "1cb118de868fd7b0e6151beb5dddfec7e03068026504010ef881e06d3872a44d",
@@ -143,12 +147,12 @@
         "bytes": 38640
       },
       "media/sandbox-options.txt": {
-        "sha256": "b98a40704129cdb5368139cab2cd8c6078284f84c460bcfd7aadb318a82aebc3",
-        "bytes": 861
+        "sha256": "f6341adaa197facc3a5fc384a827443374dc6ba18dc455548c4919ddf3db02cc",
+        "bytes": 1102
       },
       "media/scripts/items_FreshnessLunchbox.txt": {
-        "sha256": "33d699cb21c04da4bfa5954e5fa057c113fcc66c4dd9794f1be5f314535092e8",
-        "bytes": 948
+        "sha256": "73ee34956629d645b1da1210c935e67d65c0a9dbfd4dca679182df7b491e4183",
+        "bytes": 981
       },
       "media/scripts/models_FreshnessLunchbox.txt": {
         "sha256": "dd2326dd77eb244d5d40eee2f490aeffca32e7be8a076bea82b000e2a68e10a6",
@@ -171,8 +175,8 @@
         "bytes": 2266
       },
       "mod.info": {
-        "sha256": "5c743818fcd7e937f70c9264212ad9c9eac7608235a63f7471fb25a5cbb70de5",
-        "bytes": 607
+        "sha256": "1c7c1b546b454090713911d817ac063f3f2c8d4e3a26a44b567092f17b791c35",
+        "bytes": 617
       },
       "poster.png": {
         "sha256": "2b5eadda8952ee914e5de108da1cc4a4c5e80ab9f113f9cc8ab776a968d59a6a",

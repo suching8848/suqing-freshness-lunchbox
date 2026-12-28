@@ -7,6 +7,7 @@
   "IGUI_SFL_GlobalOff": "Freshness restoration is disabled in sandbox settings.",
   "IGUI_SFL_Rate": "One fresh-life interval per %1 game hours.",
   "IGUI_SFL_Capacity": "Capacity: %1.",
+  "IGUI_SFL_MaxItemWeight": "Weight limit per item %1.",
   "IGUI_SFL_TimeScope": "Box contents only; real time outside the game never counts.",
   "IGUI_SFL_CraftRejected": "Lunchbox crafting cancelled before payment: %1",
   "IGUI_SFL_CraftReason_source": "invalid source lunchbox",

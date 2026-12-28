@@ -4,6 +4,8 @@
   "Sandbox_SFL_Enabled_tooltip": "Disabling this prevents new batches. Sealed batches continue.",
   "Sandbox_SFL_BaseCapacity": "Starting capacity of newly initialized lunchboxes",
   "Sandbox_SFL_BaseCapacity_tooltip": "Default 4, range 1–30. Applied only once to each new lunchbox. Existing boxes, upgrades and original-stat restoration are never overwritten by later sandbox changes.",
+  "Sandbox_SFL_MaxItemWeight": "Maximum weight per item",
+  "Sandbox_SFL_MaxItemWeight_tooltip": "Maximum weight of one food item. Defaults to 1.0, adjustable from 0.1 to 30. Try 3.0 for a full pot. The food must still fit in the space left. Reload the save to apply to new and existing lunchboxes. Contents stay in place.",
   "Sandbox_SFL_AllowRotten": "Allow restoration of rotten food",
   "Sandbox_SFL_AllowRotten_tooltip": "Allows batches containing rotten food that still exists.",
   "Sandbox_SFL_BatchHours": "Batch restoration duration (game hours)",

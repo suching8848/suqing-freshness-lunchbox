@@ -4,6 +4,8 @@
   "Sandbox_SFL_Enabled_tooltip": "关闭时停止开启新批次，已封盒的批次继续。",
   "Sandbox_SFL_BaseCapacity": "新餐盒首次初始化容量",
   "Sandbox_SFL_BaseCapacity_tooltip": "默认4，范围1–30。每个餐盒只设置一次；之后更改沙盒不会覆盖已有餐盒、强化容量或首次规格还原。",
+  "Sandbox_SFL_MaxItemWeight": "餐盒单件重量上限",
+  "Sandbox_SFL_MaxItemWeight_tooltip": "每件食品允许的最大重量。默认 1.0，可设为 0.1–30。整锅料理可试 3.0。仍受剩余容量限制。重新进入存档后适用于所有新旧餐盒，已装物品会保留。",
   "Sandbox_SFL_AllowRotten": "允许变质食品返鲜",
   "Sandbox_SFL_AllowRotten_tooltip": "允许对已变质但仍存在的食物开启返鲜。",
   "Sandbox_SFL_BatchHours": "批次返鲜时长（游戏小时）",

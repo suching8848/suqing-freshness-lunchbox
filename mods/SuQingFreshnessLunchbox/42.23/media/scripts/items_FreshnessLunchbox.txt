@@ -8,7 +8,7 @@ module SuQingFreshnessLunchbox
         Capacity = 4,
         WeightReduction = 50,
         CanHaveHoles = false,
-        MaxItemSize = 1.0,
+        MaxItemSize = 1.0000001,
         AcceptItemFunction = SuQingFreshnessLunchbox.AcceptFood,
         AttachmentType = SuQingFreshnessLunchbox,
         StaticModel = SuQingFreshnessLunchbox_Attached,

@@ -1,7 +1,7 @@
 name=SuQing's Freshness Lunchbox
 id=SuQingFreshnessLunchbox
 author=SuQing
-modversion=0.2.0-rc.6
+modversion=0.2.0-rc.7
 icon=icon.png
 poster=poster.png
 loadModAfter=SuQingFreshnessFridge,SuQingRefrigerationUpgrade_4221,SuQingContainerUpgrade_4221,CleanUI,Neat_Crafting

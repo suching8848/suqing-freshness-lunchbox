@@ -1,4 +1,12 @@
-# 0.2.0-rc.4 — 2026-11-21
+# 更新记录 / Changelog
+
+## 0.2.0-rc.7 · 2026-12-29
+
+修复整块火腿等食品因浮点误差在重量上限处被拒绝的问题。
+新增沙盒设置「餐盒单件重量上限」，可调 0.1–30，默认仍为 1.0。整锅炖菜可试 3.0。更改后重进存档，已有餐盒保留食物，剩余容量限制照常生效。
+
+Fixed a rounding error that kept food such as whole ham out of the lunchbox at the weight limit.
+Added “Maximum weight per item” in Sandbox. The default remains 1.0, adjustable from 0.1 to 30. Try 3.0 for a pot of stew. Reload the save to apply the setting. Contents stay in place and the available space still matters.
 
 ## 0.2.0-rc.6 · 2026-12-20
 

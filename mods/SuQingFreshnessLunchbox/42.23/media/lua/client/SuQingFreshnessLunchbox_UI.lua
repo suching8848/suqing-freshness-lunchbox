@@ -44,6 +44,9 @@ local function addBox(context,item,seen,playerIndex)
     local tip=ISToolTip:new();tip:initialise();tip:setVisible(false)
     tip.description=status..' <LINE> '..
         getText('IGUI_SFL_Capacity',tostring(item:getInventory():getCapacity()))
+    if C.WeightLimit and C.WeightLimit.active then
+        tip.description=tip.description..' <LINE> '..getText('IGUI_SFL_MaxItemWeight',tostring(C.WeightLimit.active))
+    end
     option.toolTip=tip
 end
 local function inventoryMenu(playerIndex,context,items)

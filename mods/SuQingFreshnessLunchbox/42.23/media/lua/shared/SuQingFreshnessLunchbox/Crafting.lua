@@ -1,4 +1,5 @@
 require "SuQingFreshnessLunchbox/Batch"
+require "SuQingFreshnessLunchbox/WeightLimit"
 local C=SuQingFreshnessLunchbox
 C.Crafting=C.Crafting or {}
 local F=C.Crafting

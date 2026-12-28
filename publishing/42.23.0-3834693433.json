@@ -1,48 +1,61 @@
 {
   "app_id": 108600,
   "workshop_id": "3834693433",
-  "version": "0.2.0-rc.6",
-  "workshop_manifest": "2337523684690142639",
-  "content_tree_sha256": "81f4ebf98c628a50ba14566c6699409fa77379da428e026bccb0361fe314306b",
+  "version": "0.2.0-rc.7",
+  "workshop_manifest": "7617515799837710895",
+  "content_tree_sha256": "49c85c8cf3f3f00bd4af2f5de2321ece0a10fa0516b3f1b53e25b7eef28f678d",
   "mod_versions": {
-    "SuQingFreshnessLunchbox": "0.2.0-rc.6",
+    "SuQingFreshnessLunchbox": "0.2.0-rc.7",
     "SuQingLunchboxAttachedWeight_4222": "0.1.0-rc.1"
   },
-  "content_bytes": 7631323,
-  "content_file_count": 95,
-  "verified_at_bjt": "2026-12-20T12:26:51+08:00",
-  "published_at_bjt": "2026-12-20T12:20:34+08:00",
+  "content_bytes": 7637585,
+  "content_file_count": 96,
+  "verified_at_bjt": "2026-12-29T05:41:06+08:00",
+  "published_at_bjt": "2026-12-29T05:40:50+08:00",
   "anonymous_download_matches": true,
   "in_game_tested": false,
-  "previous_workshop_manifest": "2448352919512675255",
+  "previous_workshop_manifest": "2337523684690142639",
   "changed_mod_ids": [
     "SuQingFreshnessLunchbox"
   ],
   "changed_files": [
-    "mods/SuQingFreshnessLunchbox/42.23/media/lua/client/SuQingFreshnessLunchbox_AttachedContainers.lua",
-    "mods/SuQingFreshnessLunchbox/42.23/media/lua/client/SuQingFreshnessLunchbox_Crafting.lua",
-    "mods/SuQingFreshnessLunchbox/42.23/media/lua/shared/SuQingFreshnessLunchbox/Core.lua",
+    "mods/SuQingFreshnessLunchbox/42.23/media/lua/client/SuQingFreshnessLunchbox_UI.lua",
     "mods/SuQingFreshnessLunchbox/42.23/media/lua/shared/SuQingFreshnessLunchbox/Crafting.lua",
-    "mods/SuQingFreshnessLunchbox/42.23/media/lua/shared/Translate/CH/Mod.json",
+    "mods/SuQingFreshnessLunchbox/42.23/media/lua/shared/SuQingFreshnessLunchbox/WeightLimit.lua",
+    "mods/SuQingFreshnessLunchbox/42.23/media/lua/shared/Translate/CH/IG_UI.json",
     "mods/SuQingFreshnessLunchbox/42.23/media/lua/shared/Translate/CH/Sandbox.json",
-    "mods/SuQingFreshnessLunchbox/42.23/media/lua/shared/Translate/CH/Tooltip.json",
-    "mods/SuQingFreshnessLunchbox/42.23/media/lua/shared/Translate/CN/Mod.json",
+    "mods/SuQingFreshnessLunchbox/42.23/media/lua/shared/Translate/CN/IG_UI.json",
     "mods/SuQingFreshnessLunchbox/42.23/media/lua/shared/Translate/CN/Sandbox.json",
-    "mods/SuQingFreshnessLunchbox/42.23/media/lua/shared/Translate/CN/Tooltip.json",
-    "mods/SuQingFreshnessLunchbox/42.23/media/lua/shared/Translate/EN/Mod.json",
+    "mods/SuQingFreshnessLunchbox/42.23/media/lua/shared/Translate/EN/IG_UI.json",
     "mods/SuQingFreshnessLunchbox/42.23/media/lua/shared/Translate/EN/Sandbox.json",
-    "mods/SuQingFreshnessLunchbox/42.23/media/lua/shared/Translate/EN/Tooltip.json",
     "mods/SuQingFreshnessLunchbox/42.23/media/sandbox-options.txt",
-    "mods/SuQingFreshnessLunchbox/42.23/mod.info",
-    "mods/SuQingFreshnessLunchbox/common/README.txt"
+    "mods/SuQingFreshnessLunchbox/42.23/media/scripts/items_FreshnessLunchbox.txt",
+    "mods/SuQingFreshnessLunchbox/42.23/mod.info"
   ],
   "added_mod_ids": [],
-  "workshop_description_sha256": "197f908eab89003f91455b931d0bbd9537c74ff8a3b515bf3301f0e7852c65f0",
+  "workshop_description_sha256": "f558621abf8f338a0256bf28b15499eab58f046df3e8856ee257dc6aa01ab5d8",
   "offline_tests": {
     "lua_compilation": true,
     "json_parsing": true,
     "recipe_assertions": 366,
     "native_checks": 101,
-    "native_recipe_transitions": 12
+    "native_recipe_transitions": 12,
+    "weight_matrix_cases": 782,
+    "weight_matrix_matches_anonymous_download": true,
+    "fridge_load_orders": 2,
+    "seal_lock_assertions": 37,
+    "batch_assertions": 178
+  },
+  "sandbox": {
+    "added": {
+      "SuQingFreshnessLunchbox.MaxItemWeight": {
+        "type": "double",
+        "min": 0.1,
+        "max": 30.0,
+        "default": 1.0
+      }
+    },
+    "removed": [],
+    "changed_defaults": []
   }
 }
